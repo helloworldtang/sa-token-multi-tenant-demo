@@ -1,0 +1,13 @@
+package com.example.satoken;
+
+import org.mybatis.spring.annotation.MapperScan;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+@MapperScan("com.example.satoken.mapper")
+public class SaTokenMultiTenantApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(SaTokenMultiTenantApplication.class, args);
+    }
+}
